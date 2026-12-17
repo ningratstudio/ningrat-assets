@@ -1,1 +1,1 @@
-# ningrat-assets
+# Bank Assets
